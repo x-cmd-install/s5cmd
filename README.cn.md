@@ -47,7 +47,7 @@ x install s5cmd
 
 ## 流行度
 
-- **Star**: 4,241 · **Fork**: 351 · **开放 issue**: 445 · **贡献者**: 48
+- **Star**: 4,245 · **Fork**: 351 · **开放 issue**: 445 · **贡献者**: 48
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install s5cmd
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 9 | 0 | 1 | 0 |
-| last180d | 2026-06-02 | 0 | 0 | 11 | 1 | 5 | 0 |
-| 360d | 2025-12-04 | 0 | 0 | 18 | 2 | 9 | 0 |
-| last720d | 2024-12-09 | 1 | 4 | 38 | 9 | 52 | 4 |
+| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-01 | 0 | 0 | 9 | 0 | 0 | 0 |
+| last180d | 2026-06-03 | 0 | 0 | 11 | 1 | 5 | 0 |
+| 360d | 2025-12-05 | 0 | 0 | 18 | 2 | 9 | 0 |
+| last720d | 2024-12-10 | 1 | 4 | 37 | 9 | 51 | 4 |
 
 ## Release 资产
 
@@ -86,6 +86,16 @@ x install s5cmd
 | [s5cmd_2.3.0_Windows-armv6.zip](https://github.com/peak/s5cmd/releases/download/v2.3.0/s5cmd_2.3.0_Windows-armv6.zip) | 4.7 MiB | `native/win/x64` |
 | [s5cmd_checksums.txt](https://github.com/peak/s5cmd/releases/download/v2.3.0/s5cmd_checksums.txt) | 1.5 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/s5cmd) 上共有 **16** 个发行版报告此项目。**13** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.3.0` | ✅ latest |
+| Nix unstable | `2.3.0` | ✅ latest |
+| Alpine edge | `2.3.0` | ✅ latest |
+
 ## 改进这些数据
 
 s5cmd 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `s5cmd` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -95,4 +105,4 @@ s5cmd 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T08:36:17Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T09:23:00Z._
