@@ -24,6 +24,16 @@ Total: **413,597** lines of code across **1224** files in the top 5 languages.
 | Python | 515 | 8 | 107 | 3 |
 | Makefile | 219 | 23 | 79 | 7 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.8 / 10**
+
+Lowest-scoring checks:
+
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## Source
 
 - **Upstream**: <https://github.com/peak/s5cmd>
@@ -37,7 +47,7 @@ Total: **413,597** lines of code across **1224** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,253 · **Forks**: 350 · **Open issues**: 445 · **Contributors**: 48
+- **Stars**: 4,254 · **Forks**: 350 · **Open issues**: 445 · **Contributors**: 48
 
 ## Totals (cumulative)
 
@@ -47,12 +57,12 @@ Total: **413,597** lines of code across **1224** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 0 | 0 | 8 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 0 | 0 | 11 | 1 | 4 | 0 |
-| 360d | 2025-12-16 | 0 | 0 | 17 | 2 | 9 | 0 |
-| last720d | 2024-12-21 | 0 | 2 | 33 | 7 | 50 | 2 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 0 | 0 | 8 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 0 | 0 | 10 | 1 | 4 | 0 |
+| 360d | 2025-12-17 | 0 | 0 | 17 | 2 | 9 | 0 |
+| last720d | 2024-12-22 | 0 | 2 | 33 | 7 | 50 | 2 |
 
 ## Release assets
 
@@ -85,4 +95,4 @@ Install metadata for s5cmd lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:24:19Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:22:48Z._
